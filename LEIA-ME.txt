@@ -1,0 +1,19 @@
+JNR ILIMITADA — SITE
+
+Como abrir:
+1. Extraia a pasta JNR_ILIMITADA_COMPLETO para o computador.
+2. Abra a pasta.
+3. Faça duplo clique em ABRIR_SITE.bat ou abra index.html no navegador.
+
+Estrutura:
+- index.html: página inicial com os três cartões de serviços.
+- jardinagem.html: galeria com cinco comparações ilustrativas de jardinagem.
+- carpintaria.html: galeria com cinco comparações ilustrativas de carpintaria.
+- remodelacoes.html: galeria com cinco comparações ilustrativas de remodelações de interiores.
+- imagens/: fotografias de comparação antes/depois utilizadas nas galerias.
+
+Os cartões da página inicial abrem diretamente a página do respetivo serviço.
+Os links de regresso levam à página inicial.
+As imagens são ilustrativas e não devem ser apresentadas como obras reais da empresa.
+
+Identidade visual atualizada: carvão, cobre, verde folha e marfim. Estrutura, textos e fotografias das galerias mantidos.
